@@ -129,6 +129,23 @@ That's it. That's the basics of dynamic programming: Don't repeat the work you'v
 
 One of the tricks to getting better at dynamic programming is to study some of the classic examples.
 
+## How to Identify a Dynamic Programming Problem
+
+A problem can often be solved using dynamic programming if:
+
+- It can be broken into overlapping subproblems.
+- It exhibits optimal substructure, meaning an optimal solution can be constructed from optimal solutions of its subproblems.
+- A naive recursive solution leads to repeated computations.
+
+## Common Mistakes in Dynamic Programming
+
+- Forgetting to clearly define base cases.
+- Using recursive solutions without memoization, often leading to TLE.
+- Defining an incorrect or incomplete DP state.
+- Using more memory than necessary when only previous states are required.
+- Confusing top-down (memoization) and bottom-up (tabulation) approaches.
+
+
 ## Classic Dynamic Programming Problems
 | Name                                           | Description/Example                                                                                                                                                                                                            |
 | ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
